@@ -44,10 +44,10 @@ def main():
     messages.printSchema()
 
     # TODO 7: Filter messages containing ERROR
-    filtered_df = messages
-    # filtered_df = messages.filter(
-    #     col("message").contains("ERROR")
-    # )
+ 
+    filtered_df = messages.filter(
+        col("message").contains("ERROR")
+    )
 
     # TODO 8: Write streaming results to the console
     query = (
